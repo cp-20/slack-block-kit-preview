@@ -1,0 +1,118 @@
+<!doctype html>
+<!-- Source of public/og.png (1200x630). Rendered by scripts/og-image.mjs; edit here, then run `pnpm og`. -->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  @font-face { font-family: Geist; src: url(../../node_modules/@fontsource-variable/geist/files/geist-latin-wght-normal.woff2) format("woff2"); font-weight: 100 900; }
+  @font-face { font-family: Geist Mono; src: url(../../node_modules/@fontsource-variable/geist-mono/files/geist-mono-latin-wght-normal.woff2) format("woff2"); font-weight: 100 900; }
+  @font-face { font-family: Lato; src: url(../../node_modules/@fontsource/lato/files/lato-latin-400-normal.woff2) format("woff2"); font-weight: 400; }
+  @font-face { font-family: Lato; src: url(../../node_modules/@fontsource/lato/files/lato-latin-700-normal.woff2) format("woff2"); font-weight: 700; }
+  @font-face { font-family: Lato; src: url(../../node_modules/@fontsource/lato/files/lato-latin-900-normal.woff2) format("woff2"); font-weight: 900; }
+  :root {
+    --bg: #141415; --surface: #19191b; --raised: #232325; --sunken: #0f0f10;
+    --hairline: rgba(237,237,237,.08); --hairline-strong: rgba(237,237,237,.14);
+    --text: #ededed; --text-2: #a1a1a6; --muted: #85858b; --accent: #dba4d6;
+    --key: #8fc1e3; --str: #d9bb8c; --num: #e59d80; --punct: #85858b;
+    --sk-text: #1d1c1d; --sk-muted: #616061; --sk-border: rgba(29,28,29,.13); --sk-link: #1264a3;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body { background: var(--bg); color: var(--text); font-family: Geist, sans-serif; position: relative; -webkit-font-smoothing: antialiased; }
+
+  .copy { position: absolute; left: 64px; top: 0; bottom: 0; width: 420px; display: flex; flex-direction: column; justify-content: center; gap: 24px; }
+  .brand { display: flex; align-items: center; gap: 12px; font: 500 20px/1 "Geist Mono", monospace; color: var(--text-2); }
+  .brand svg { width: 36px; height: 36px; }
+  h1 { font-size: 58px; line-height: 1.04; font-weight: 500; letter-spacing: -0.025em; }
+  .lede { font-size: 22px; line-height: 1.4; color: var(--text-2); }
+  .formats { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+  .formats span { font: 500 16px/1 "Geist Mono", monospace; color: var(--text-2); border: 1px solid var(--hairline-strong); border-radius: 8px; padding: 8px 12px; }
+
+  .window { position: absolute; left: 532px; top: 56px; right: 0; bottom: -24px; background: var(--surface); border: 1px solid var(--hairline-strong); border-right: 0; border-radius: 16px 0 0 0; overflow: hidden; display: grid; grid-template-columns: 216px 1fr; grid-template-rows: 44px 1fr; box-shadow: 0 24px 64px rgba(0,0,0,.5); }
+  .bar { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; padding: 0 16px; border-bottom: 1px solid var(--hairline); }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--raised); }
+  .bar .link { margin-left: auto; margin-right: 8px; font: 500 13px/1 Geist, sans-serif; background: var(--text); color: var(--bg); padding: 7px 12px; border-radius: 8px; }
+  .bar .url { margin-left: 16px; font: 13px/1 "Geist Mono", monospace; color: var(--muted); }
+  .code { background: var(--sunken); border-right: 1px solid var(--hairline); padding: 16px 0 0 16px; font: 13px/21px "Geist Mono", monospace; color: var(--punct); white-space: pre; overflow: hidden; }
+  .k { color: var(--key); } .s { color: var(--str); } .n { color: var(--num); }
+  .preview { background: #fff; padding: 22px 0 0 20px; overflow: hidden; }
+
+  /* Slack message built from blocks */
+  .msg { display: grid; grid-template-columns: 36px 1fr; column-gap: 8px; font-family: Lato, sans-serif; color: var(--sk-text); width: 412px; font-size: 15px; line-height: 22px; }
+  .avatar { width: 36px; height: 36px; border-radius: 8px; }
+  .who { display: flex; align-items: baseline; gap: 5px; }
+  .who b { font-weight: 900; }
+  .tag { align-self: center; background: rgba(29,28,29,.13); color: rgba(29,28,29,.7); font-size: 10px; font-weight: 700; padding: 1px 3px; border-radius: 3px; line-height: 13px; }
+  .who time { color: var(--sk-muted); font-size: 12px; margin-left: 3px; }
+  .header { font-size: 18px; font-weight: 900; line-height: 24px; margin: 4px 0 6px; }
+  .mention { background: rgba(29,155,209,.1); color: var(--sk-link); border-radius: 3px; padding: 0 2px; }
+  .fields { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 16px; margin: 10px 0; }
+  .fields b { display: block; font-weight: 700; }
+  code { font: 12px Monaco, Menlo, monospace; color: #e01e5a; background: rgba(29,28,29,.04); border: 1px solid var(--sk-border); border-radius: 3px; padding: 1px 3px; }
+  .row { display: flex; gap: 8px; margin: 12px 0 10px; }
+  .btn { font-size: 13px; font-weight: 700; height: 28px; padding: 0 12px; border-radius: 8px; display: inline-flex; align-items: center; border: 1px solid rgba(29,28,29,.3); }
+  .primary { background: #007a5a; color: #fff; border-color: transparent; } .danger { background: #e01e5a; color: #fff; border-color: transparent; }
+  .context { display: flex; align-items: center; gap: 8px; color: var(--sk-muted); font-size: 12px; }
+  .context img { width: 20px; height: 20px; border-radius: 4px; }
+  .att { margin-top: 14px; position: relative; padding-left: 16px; }
+  .att::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; border-radius: 8px; background: #2eb886; }
+  .att b { font-weight: 700; }
+  .att .foot { color: var(--sk-muted); font-size: 12px; margin-top: 2px; }
+</style>
+</head>
+<body>
+  <div class="copy">
+    <div class="brand">
+      <svg viewBox="0 0 20 20"><rect width="20" height="20" rx="5" fill="#232325"/><rect x="5" y="5.5" width="10" height="2" rx="1" fill="#ededed"/><rect x="5" y="9" width="6" height="2" rx="1" fill="#ededed" opacity=".55"/><rect x="5" y="12.5" width="4" height="2.5" rx="1.25" fill="#dba4d6"/></svg>
+      slack.cp20.dev
+    </div>
+    <h1>Block Kit Preview for Slack</h1>
+    <p class="lede">Paste the payload you send to Slack, see it drawn like the client, share it as a link</p>
+    <div class="formats"><span>blocks</span><span>attachments</span><span>modals</span><span>App Home</span></div>
+  </div>
+
+  <div class="window">
+    <div class="bar"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span class="url">slack.cp20.dev/#p1=…</span><span class="link">Copy link</span></div>
+<div class="code">{
+  <span class="k">"text"</span>: <span class="s">"Deploy request"</span>,
+  <span class="k">"blocks"</span>: [
+    { <span class="k">"type"</span>: <span class="s">"header"</span>,
+      <span class="k">"text"</span>: { … } },
+    { <span class="k">"type"</span>: <span class="s">"section"</span>,
+      <span class="k">"fields"</span>: [
+        { <span class="k">"type"</span>: <span class="s">"mrkdwn"</span>,
+          <span class="k">"text"</span>: <span class="s">"*Version*…"</span> },
+        …
+      ] },
+    { <span class="k">"type"</span>: <span class="s">"actions"</span>,
+      <span class="k">"elements"</span>: [
+        { <span class="k">"type"</span>: <span class="s">"button"</span>,
+          <span class="k">"style"</span>: <span class="s">"primary"</span>,
+          <span class="k">"action_id"</span>: <span class="s">"ok"</span> },
+        …
+      ] }
+  ],
+  <span class="k">"attachments"</span>: [
+    { <span class="k">"color"</span>: <span class="s">"good"</span>,</div>
+    <div class="preview">
+      <div class="msg">
+        <img class="avatar" src="../../public/samples/avatar.png" />
+        <div>
+          <div class="who"><b>Deploy Bot</b><span class="tag">APP</span><time>10:42 AM</time></div>
+          <div class="header">Deploy request</div>
+          <div><span class="mention">@user</span> wants to deploy <b>checkout-api</b> to <b>production</b>.</div>
+          <div class="fields">
+            <div><b>Version</b><code>v2.14.0</code></div>
+            <div><b>Previous</b><code>v2.13.2</code></div>
+            <div><b>Changes</b>12 commits</div>
+            <div><b>Error rate</b>0.02%</div>
+          </div>
+          <div class="row"><span class="btn primary">Approve</span><span class="btn danger">Reject</span><span class="btn">View pipeline</span></div>
+          <div class="context"><img src="../../public/samples/person-1.png" />Requested today at 10:41 AM</div>
+          <div class="att"><b>Canary healthy</b><div>30 minutes, no new errors</div><div class="foot">monitor | Today at 10:40 AM</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

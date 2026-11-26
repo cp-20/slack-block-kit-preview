@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Block Kit Preview for Slack: messages, modals, and App Home</title>
+    <meta name="description" content="Preview Slack Block Kit payloads (messages, attachments, modals, and App Home) in your browser, check them against API limits, and share them as a link." />
+    <link rel="canonical" href="https://slack.cp20.dev/" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#eeeeef" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f0f10" media="(prefers-color-scheme: dark)" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Block Kit Preview for Slack" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://slack.cp20.dev/" />
+    <meta property="og:title" content="Block Kit Preview for Slack: messages, modals, and App Home" />
+    <meta property="og:description" content="Preview Slack Block Kit payloads (messages, attachments, modals, and App Home) in your browser, check them against API limits, and share them as a link." />
+    <meta property="og:image" content="https://slack.cp20.dev/og.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Block Kit Preview for Slack: a JSON editor next to a Slack message rendered from Block Kit" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Block Kit Preview for Slack: messages, modals, and App Home" />
+    <meta name="twitter:description" content="Preview Slack Block Kit payloads (messages, attachments, modals, and App Home) in your browser, check them against API limits, and share them as a link." />
+    <meta name="twitter:image" content="https://slack.cp20.dev/og.png" />
+    <meta name="twitter:image:alt" content="Block Kit Preview for Slack: a JSON editor next to a Slack message rendered from Block Kit" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="alternate" type="text/markdown" href="/llms.txt" title="Docs for AI agents" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Block Kit Preview for Slack",
+        "url": "https://slack.cp20.dev/",
+        "description": "Preview Slack Block Kit payloads (messages, attachments, modals, and App Home) in your browser, check them against API limits, and share them as a link.",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "image": "https://slack.cp20.dev/og.png",
+        "inLanguage": "en",
+        "featureList": [
+          "Live preview of Slack messages, Block Kit blocks, attachments, modals, and App Home",
+          "Validation against Slack API limits with line and column locations",
+          "Shareable links, with nothing stored on a server"
+        ],
+        "author": {
+          "@type": "Person",
+          "name": "cp-20",
+          "url": "https://github.com/cp-20"
+        },
+        "codeRepository": "https://github.com/cp-20/slack-block-kit-preview"
+      }
+    </script>
+    <script src="/theme.js"></script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <!-- Read by agents and crawlers that don't run JavaScript; removed once the app starts -->
+    <div id="static-intro">
+      <h1>Block Kit Preview for Slack</h1>
+      <p>Preview a Slack payload (a message with blocks and attachments, a modal, or an App Home tab) as it looks in the Slack client, validate it against Slack API rules, and share it as a link.</p>
+      <p>For AI agents, see <a href="/llms.txt">/llms.txt</a>. Documentation: <a href="/docs">/docs</a>. Examples: <a href="/gallery">/gallery</a>.</p>
+    </div>
+    <noscript>This tool runs in your browser and requires JavaScript.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

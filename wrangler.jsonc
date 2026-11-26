@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Static-only Worker: everything is served from ./dist. No Worker script, no server-side state.
+  // Payloads live in the URL fragment (#p1=...), which browsers never send to the server.
+  "name": "slack-block-kit-preview",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  },
+  "routes": [{ "pattern": "slack.cp20.dev", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false
+}

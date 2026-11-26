@@ -1,0 +1,8 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`share links (#p1=) > keeps the frozen dictionary byte-for-byte 1`] = `
+{
+  "length": 8102,
+  "sha256": "7387f50f601c7ba561c157517ca60b7492d9408dbcc61a5a89ded2a2284af282",
+}
+`;
