@@ -1313,10 +1313,9 @@ function Unknown({ v, label }: { v: unknown; label: string }) {
 export function notificationText(m: Message): string {
   if (typeof m.text === "string" && m.text.trim()) {
     if (m.mrkdwn === false) return m.text;
-    return parseMrkdwn(m.text)
-      .map((b) => (b.t === "p" ? toPlain(b.c).replace(/\n/g, " ") : b.t === "pre" ? b.v : ""))
-      .join(" ")
-      .trim();
+    const flat = (blocks: MdBlock[]): string =>
+      blocks.map((b) => (b.t === "p" ? toPlain(b.c).replace(/\n/g, " ") : b.t === "pre" ? b.v : flat(b.c))).join(" ");
+    return flat(parseMrkdwn(m.text)).replace(/\s+/g, " ").trim();
   }
   const a = m.attachments.find((x) => isObj(x) && (x.fallback || x.text));
   return a ? String(a.fallback ?? a.text) : "";
